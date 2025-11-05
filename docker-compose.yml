@@ -1,0 +1,4 @@
+include:
+  - ./core/authentik/docker-compose.yml
+  - ./core/caddy/docker-compose.yml
+  - ./core/netbird/infrastructure_files/artifacts/docker-compose.yml
